@@ -1,3 +1,6 @@
 stock_data.bin
 stock_data.csv
 target/
+.DS_Store
+**/.DS_Store
+*.class
